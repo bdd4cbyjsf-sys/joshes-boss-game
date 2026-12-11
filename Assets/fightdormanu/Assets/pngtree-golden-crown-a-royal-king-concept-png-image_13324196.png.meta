@@ -1,0 +1,574 @@
+fileFormatVersion: 2
+guid: 7cfd9cbb9346e3e45b83b3a26cffa5e2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9009907456855103048
+    second: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_0
+  - first:
+      213: -3399767415207136497
+    second: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_1
+  - first:
+      213: -7032159177343098430
+    second: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_2
+  - first:
+      213: -3661557160580785000
+    second: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_3
+  - first:
+      213: -2510143702498660127
+    second: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_4
+  - first:
+      213: -5984362372010097599
+    second: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_5
+  - first:
+      213: -8369380731609868880
+    second: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_6
+  - first:
+      213: 2514637250570441716
+    second: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_7
+  - first:
+      213: 8177246302873976373
+    second: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_8
+  - first:
+      213: -8320362202049136402
+    second: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_9
+  - first:
+      213: 5798754402745007775
+    second: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_10
+  - first:
+      213: -7446034001838157584
+    second: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_11
+  - first:
+      213: 6003353805872461904
+    second: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_12
+  - first:
+      213: 6077778374231007390
+    second: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_13
+  - first:
+      213: 6379557645606015346
+    second: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_14
+  - first:
+      213: -1326356514797681138
+    second: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_15
+  - first:
+      213: 7244639236847787125
+    second: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 946
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9220f87e066f280800000000000000
+      internalID: -9009907456855103048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_1
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 1065
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0371a17c8991d0d0800000000000000
+      internalID: -3399767415207136497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_2
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1091
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c126767c70c86e90800000000000000
+      internalID: -7032159177343098430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_3
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 946
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c5bc689298f2dc0800000000000000
+      internalID: -3661557160580785000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_4
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1065
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e032651a9d2a2dd0800000000000000
+      internalID: -2510143702498660127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_5
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 1091
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144cf11112643fca0800000000000000
+      internalID: -5984362372010097599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_6
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 1008
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b51566419cf9db80800000000000000
+      internalID: -8369380731609868880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_7
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 1045
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f3573b9149c5e220800000000000000
+      internalID: 2514637250570441716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_8
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 1008
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53efda3003a6b7170800000000000000
+      internalID: 8177246302873976373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_9
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 1045
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8364019a2288c80800000000000000
+      internalID: -8320362202049136402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_10
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 947
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e395bf760597050800000000000000
+      internalID: 5798754402745007775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_11
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 978
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0d4fea68f5aa890800000000000000
+      internalID: -7446034001838157584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_12
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 947
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0587404ba72305350800000000000000
+      internalID: 6003353805872461904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_13
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 978
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90279bda3b985450800000000000000
+      internalID: 6077778374231007390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_14
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 13
+        width: 1182
+        height: 855
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271597ad0edb88850800000000000000
+      internalID: 6379557645606015346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_15
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 862
+        width: 75
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0685f1f6c5d79de0800000000000000
+      internalID: -1326356514797681138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-golden-crown-a-royal-king-concept-png-image_13324196_16
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 862
+        width: 75
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c5b2e80012a8460800000000000000
+      internalID: 7244639236847787125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pngtree-golden-crown-a-royal-king-concept-png-image_13324196_0: -9009907456855103048
+      pngtree-golden-crown-a-royal-king-concept-png-image_13324196_1: -3399767415207136497
+      pngtree-golden-crown-a-royal-king-concept-png-image_13324196_10: 5798754402745007775
+      pngtree-golden-crown-a-royal-king-concept-png-image_13324196_11: -7446034001838157584
+      pngtree-golden-crown-a-royal-king-concept-png-image_13324196_12: 6003353805872461904
+      pngtree-golden-crown-a-royal-king-concept-png-image_13324196_13: 6077778374231007390
+      pngtree-golden-crown-a-royal-king-concept-png-image_13324196_14: 6379557645606015346
+      pngtree-golden-crown-a-royal-king-concept-png-image_13324196_15: -1326356514797681138
+      pngtree-golden-crown-a-royal-king-concept-png-image_13324196_16: 7244639236847787125
+      pngtree-golden-crown-a-royal-king-concept-png-image_13324196_2: -7032159177343098430
+      pngtree-golden-crown-a-royal-king-concept-png-image_13324196_3: -3661557160580785000
+      pngtree-golden-crown-a-royal-king-concept-png-image_13324196_4: -2510143702498660127
+      pngtree-golden-crown-a-royal-king-concept-png-image_13324196_5: -5984362372010097599
+      pngtree-golden-crown-a-royal-king-concept-png-image_13324196_6: -8369380731609868880
+      pngtree-golden-crown-a-royal-king-concept-png-image_13324196_7: 2514637250570441716
+      pngtree-golden-crown-a-royal-king-concept-png-image_13324196_8: 8177246302873976373
+      pngtree-golden-crown-a-royal-king-concept-png-image_13324196_9: -8320362202049136402
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

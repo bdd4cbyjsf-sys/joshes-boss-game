@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/Intro.unity
+    guid: c852f40f8641f5d498689aa7b35620f1
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSSFIGHTER2.unity
+    guid: 9d4703cb68312dd488400b3be7a1f897
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSSFIGHTER.unity
+    guid: 706ae4c9fff6d7c4fa9b5eea5b46aac4
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS1.unity
+    guid: 4e675eb63db204441bf52740bd8bb337
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS2.unity
+    guid: 1887a51dc79d8d5468e1256a2e7cabd7
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/Lose.unity
+    guid: 569e8decc3bff8f45bd4feaf1ace310c
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/WIN.unity
+    guid: 67d6a2d58f38e3946be2ef462cf80a09
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS3.unity
+    guid: 65762cdab0cef264597005e74d0dfd1d
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS4.unity
+    guid: 060df175fe11a7b468d6456b62e834b4
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS5.unity
+    guid: 2d5c822e13339284290199936a0914e2
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS6.unity
+    guid: d39b4550b47798e46bd9848d9021efeb
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS7.unity
+    guid: ceed79adfdf4f21479148699011b4ed0
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS8.unity
+    guid: 7f23f9e250b2f274ba3368e24824e864
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS9.unity
+    guid: d4cbb18e1c770b24e9a9528c5c77719a
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS10.unity
+    guid: e3fbb3f1f05c57f4993ad4ef8caec4bb
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS11.unity
+    guid: 72eb8da6b26b9c5498b5b93ccd880f50
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS12.unity
+    guid: b7bb69061128204408100be9e24ae915
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS13.unity
+    guid: 82fd6c2c86af15a40ac4f035ee4b5552
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSSFIGHTER3.unity
+    guid: dc9081fe201928a46ac4c54f0afdb226
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS14.unity
+    guid: ffa3da4ab62e42040aaa1ae545930fd2
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS15.unity
+    guid: 8e1d0f5c6c760f142a30b871570d2bfd
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS16.unity
+    guid: bb0ec754ddf752c49be421a3209f6d7b
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS17.unity
+    guid: 5f1bc4ace2280274caac6ad3d63de2d1
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS18.unity
+    guid: 958ad781cf468d644a9816511a67e186
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS19.unity
+    guid: 63d558187d3e711499fa1a65bc10401a
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS20.unity
+    guid: 9957c227005d81f4a9eb9f7b2a849530
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/Tournament.unity
+    guid: 15d94ad228261564b857e8bc149e6c8c
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/Random.unity
+    guid: 88e7622ac0f93c5428995ab37e5f39d5
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS21.unity
+    guid: 22a305a6dd7b19349a35a5daca503663
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS22.unity
+    guid: 09f43e51b9b67304a8b04cc0addc85f4
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS23.unity
+    guid: 4ca3cdf464b273d47983f734e12ef08f
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS24.unity
+    guid: 9ac5b184e4931e34eb300353e67f3e83
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS25.unity
+    guid: f70af23043b6caf4bbb0ef0a0c2c6f00
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS26.unity
+    guid: 9d06ca47053dd8e4d98dd3a5aeaa0d16
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS27.unity
+    guid: 811853c27c524b34294470753563e9b9
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSSFIGHTER4.unity
+    guid: a5e0ce50713a88e459da96727827a7fc
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS28.unity
+    guid: 31b0f72db78290048bf9cd5129615d64
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS29.unity
+    guid: 339fc2f3bb8595848bd4463b70062fe7
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS30.unity
+    guid: 26d6aa96b28b433419f088137d1460c8
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS31.unity
+    guid: 1f6817f74067e314cb5b5cba0955b7fc
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/PlayerSettings.unity
+    guid: aabbccddeeff00112233445566778805
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/Admin.unity
+    guid: 61123255ad65d8e48bba48b1e3a61a9a
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS32.unity
+    guid: 737fa8e74232c4f48b9a52f48bd5d47a
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSS33.unity
+    guid: c93749bf928d59749aac802b29b25973
+  - enabled: 1
+    path: Assets/fightdormanu/Assets/BOSSFIGHTER5.unity
+    guid: bbaaa542e517bb24296f4a24f305b5ec
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

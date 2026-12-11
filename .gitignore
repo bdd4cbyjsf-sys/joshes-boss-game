@@ -1,0 +1,20 @@
+# Unity generated / caches
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.plastic/
+/.utmp/
+/.vs/
+/.gradle/
+
+# Archives
+*.zip
+
+# OS
+.DS_Store

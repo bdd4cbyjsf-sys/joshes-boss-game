@@ -1,0 +1,990 @@
+fileFormatVersion: 2
+guid: a2d18b5100fe1864fb336e43b55e557e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5091461622695374721
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_0
+  - first:
+      213: -2057718024859111465
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_1
+  - first:
+      213: -3619749932140524165
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_2
+  - first:
+      213: -74860483374796404
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_3
+  - first:
+      213: 1696419631668470027
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_4
+  - first:
+      213: 5396610498956423338
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_5
+  - first:
+      213: 1759974803058992919
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_6
+  - first:
+      213: 8174920348746606766
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_7
+  - first:
+      213: -5083685352918307530
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_8
+  - first:
+      213: -6304558306958884164
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_9
+  - first:
+      213: -5627439043652216305
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_10
+  - first:
+      213: 8331359339324546133
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_11
+  - first:
+      213: 6849067333236650117
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_12
+  - first:
+      213: -596410267166760560
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_13
+  - first:
+      213: -6128402051243805259
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_14
+  - first:
+      213: -3053016592034552966
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_15
+  - first:
+      213: 6474298634792395995
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_16
+  - first:
+      213: 5668715290779202910
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_17
+  - first:
+      213: -5564658759412272636
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_18
+  - first:
+      213: 9031470179559228908
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_19
+  - first:
+      213: -3613585080001298854
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_20
+  - first:
+      213: -7841295512828286025
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_21
+  - first:
+      213: 7515285052555453108
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_22
+  - first:
+      213: 7670516521630088005
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_23
+  - first:
+      213: 3980977811623631872
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_24
+  - first:
+      213: 948736580145579727
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_25
+  - first:
+      213: 8962549319553191887
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_26
+  - first:
+      213: 7238078952440333613
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_27
+  - first:
+      213: 2768384276862508189
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_28
+  - first:
+      213: -5473742391718238769
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_29
+  - first:
+      213: 2710232666457784928
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_30
+  - first:
+      213: 4098563933928795083
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_31
+  - first:
+      213: -557443457440888603
+    second: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 946
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7055bf31ae7759b0800000000000000
+      internalID: -5091461622695374721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_1
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 13
+        width: 530
+        height: 1180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dfaa50db548173e0800000000000000
+      internalID: -2057718024859111465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_2
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1065
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d050f6d9014cdc0800000000000000
+      internalID: -3619749932140524165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_3
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 1090
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c813bb879ca06fef0800000000000000
+      internalID: -74860483374796404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_4
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 1008
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01299fbaa4ea8710800000000000000
+      internalID: 1696419631668470027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_5
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 1045
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa0f07508ac94ea40800000000000000
+      internalID: 5396610498956423338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_6
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 947
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71728f532cfac6810800000000000000
+      internalID: 1759974803058992919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_7
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 978
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8672e9eb6237170800000000000000
+      internalID: 8174920348746606766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_8
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 862
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63da2752b1f1379b0800000000000000
+      internalID: -5083685352918307530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_9
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 862
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb24aff6f95b188a0800000000000000
+      internalID: -6304558306958884164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_10
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 614
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a12f7510257e1b0800000000000000
+      internalID: -5627439043652216305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_11
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 786
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c929c7d2fee9370800000000000000
+      internalID: 8331359339324546133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_12
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 811
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5807d40a376cc0f50800000000000000
+      internalID: 6849067333236650117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_13
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 728
+        width: 52
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091212d950029b7f0800000000000000
+      internalID: -596410267166760560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_14
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 766
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b576d6ddca83faa0800000000000000
+      internalID: -6128402051243805259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_15
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 668
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73286ac59181a5d0800000000000000
+      internalID: -3053016592034552966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_16
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 699
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4e8985e4459d950800000000000000
+      internalID: 6474298634792395995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_17
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 345
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5538b7d5825bae40800000000000000
+      internalID: 5668715290779202910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_18
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 464
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40237f4575c56c2b0800000000000000
+      internalID: -5564658759412272636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_19
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 489
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5492c074a365d70800000000000000
+      internalID: 9031470179559228908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_20
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 407
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5efedce387f9ddc0800000000000000
+      internalID: -3613585080001298854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_21
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 444
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb610ba64f1e2390800000000000000
+      internalID: -7841295512828286025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_22
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 346
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2ee5700f7ab4860800000000000000
+      internalID: 7515285052555453108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_23
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 377
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bb683e226237a60800000000000000
+      internalID: 7670516521630088005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_24
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 261
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00cd9804a364f3730800000000000000
+      internalID: 3980977811623631872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_25
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 261
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc60ffc94e69a2d00800000000000000
+      internalID: 948736580145579727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_26
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 13
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf03e9de1f516c70800000000000000
+      internalID: 8962549319553191887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_27
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 185
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2500705572d27460800000000000000
+      internalID: 7238078952440333613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_28
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 210
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c9a2015d64b6620800000000000000
+      internalID: 2768384276862508189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_29
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 127
+        width: 52
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc523adbb4c5904b0800000000000000
+      internalID: -5473742391718238769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_30
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 165
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06240ee204eac9520800000000000000
+      internalID: 2710232666457784928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_31
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 67
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcbad0bce2601e830800000000000000
+      internalID: 4098563933928795083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_32
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 98
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8ced001209348f0800000000000000
+      internalID: -557443457440888603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_0: -5091461622695374721
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_1: -2057718024859111465
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_10: -5627439043652216305
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_11: 8331359339324546133
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_12: 6849067333236650117
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_13: -596410267166760560
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_14: -6128402051243805259
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_15: -3053016592034552966
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_16: 6474298634792395995
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_17: 5668715290779202910
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_18: -5564658759412272636
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_19: 9031470179559228908
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_2: -3619749932140524165
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_20: -3613585080001298854
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_21: -7841295512828286025
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_22: 7515285052555453108
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_23: 7670516521630088005
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_24: 3980977811623631872
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_25: 948736580145579727
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_26: 8962549319553191887
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_27: 7238078952440333613
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_28: 2768384276862508189
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_29: -5473742391718238769
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_3: -74860483374796404
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_30: 2710232666457784928
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_31: 4098563933928795083
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_32: -557443457440888603
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_4: 1696419631668470027
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_5: 5396610498956423338
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_6: 1759974803058992919
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_7: 8174920348746606766
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_8: -5083685352918307530
+      pngtree-metal-tin-can-realistic-3d-drink-icon-png-image_13288246_9: -6304558306958884164
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

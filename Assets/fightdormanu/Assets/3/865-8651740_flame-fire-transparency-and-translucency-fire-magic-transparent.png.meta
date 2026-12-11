@@ -1,0 +1,1042 @@
+fileFormatVersion: 2
+guid: f9786edbefe8021459e5a2a47399cee4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4057705390375966299
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_0
+  - first:
+      213: -2239307397723009077
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_1
+  - first:
+      213: 3855339095920359345
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_2
+  - first:
+      213: -5818330967534232682
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_3
+  - first:
+      213: -3104839508599600908
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_4
+  - first:
+      213: -5266562251813836914
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_5
+  - first:
+      213: 279570544377209119
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_6
+  - first:
+      213: 5509137413224929772
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_7
+  - first:
+      213: -2105299928211731412
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_8
+  - first:
+      213: -3524157689563182467
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_9
+  - first:
+      213: -8679351972017654980
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_10
+  - first:
+      213: -2600173097501158212
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_11
+  - first:
+      213: -7329243680596191662
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_12
+  - first:
+      213: 8093385555061095395
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_13
+  - first:
+      213: 887371859910362837
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_14
+  - first:
+      213: 1525424633642317784
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_15
+  - first:
+      213: 4479574179813726961
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_16
+  - first:
+      213: 8440295331796355953
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_17
+  - first:
+      213: -7396919523044385666
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_18
+  - first:
+      213: -3059244801345146285
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_19
+  - first:
+      213: 1081301908163318143
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_20
+  - first:
+      213: 4961666853988032570
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_21
+  - first:
+      213: -47234632440767632
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_22
+  - first:
+      213: -1638855217142291545
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_23
+  - first:
+      213: 4288770759994070515
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_24
+  - first:
+      213: 108420081941974789
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_25
+  - first:
+      213: 3554027114226634310
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_26
+  - first:
+      213: -8492823343882884572
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_27
+  - first:
+      213: 6584054924919894034
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_28
+  - first:
+      213: 763023586749962799
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_29
+  - first:
+      213: -5209501081927380451
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_30
+  - first:
+      213: 2451738895937694926
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_31
+  - first:
+      213: -7355459998625990052
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_32
+  - first:
+      213: 944534487635943945
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_33
+  - first:
+      213: 2243627609170008153
+    second: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1100
+        height: 908
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b561c8ccd8ddf4830800000000000000
+      internalID: 4057705390375966299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_1
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 308
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcfc0df39c16ce0e0800000000000000
+      internalID: -2239307397723009077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_2
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 316
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b732053b7ae08530800000000000000
+      internalID: 3855339095920359345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_3
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 302
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b9776dfc2214fa0800000000000000
+      internalID: -5818330967534232682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_4
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 298
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f88255cae469e4d0800000000000000
+      internalID: -3104839508599600908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 292
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e87a721198969e6b0800000000000000
+      internalID: -5266562251813836914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_6
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 288
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11244bcdeb31e300800000000000000
+      internalID: 279570544377209119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_7
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 293
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce91616e943647c40800000000000000
+      internalID: 5509137413224929772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_8
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 276
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2cc841aed878c2e0800000000000000
+      internalID: -2105299928211731412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_9
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 271
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a002dc04da71fc0800000000000000
+      internalID: -3524157689563182467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_10
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 281
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c333d4bdd5fbc8780800000000000000
+      internalID: -8679351972017654980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_11
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 266
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb49ae818545aebd0800000000000000
+      internalID: -2600173097501158212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_12
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 260
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25699c954bb494a90800000000000000
+      internalID: -7329243680596191662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_13
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 268
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebb1bf184b715070800000000000000
+      internalID: 8093385555061095395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_14
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 256
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d682ad4104905c00800000000000000
+      internalID: 887371859910362837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_15
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 259
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d771eb4f956b2510800000000000000
+      internalID: 1525424633642317784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_16
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 251
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa1fc49bf4aa2e30800000000000000
+      internalID: 4479574179813726961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_17
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 240
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b0c1bb2e3f12570800000000000000
+      internalID: 8440295331796355953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_18
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 235
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c99c462ecd85990800000000000000
+      internalID: -7396919523044385666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_19
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 229
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352bcdecf016b85d0800000000000000
+      internalID: -3059244801345146285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_20
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 231
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f71d6034b5e810f00800000000000000
+      internalID: 1081301908163318143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_21
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 229
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3069c537b16bd440800000000000000
+      internalID: 4961666853988032570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_22
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 210
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b95402a50385ff0800000000000000
+      internalID: -47234632440767632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_23
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 52
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a320ffecdd9149e0800000000000000
+      internalID: -1638855217142291545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_24
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 37
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f557888846c48b30800000000000000
+      internalID: 4288770759994070515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_25
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 54
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f8ba67d7f218100800000000000000
+      internalID: 108420081941974789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_26
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 51
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ec59194d0725130800000000000000
+      internalID: 3554027114226634310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_27
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 40
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a27b76a2e632a80800000000000000
+      internalID: -8492823343882884572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_28
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 55
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210f28502134f5b50800000000000000
+      internalID: 6584054924919894034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_29
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 36
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ad973d8edc69a00800000000000000
+      internalID: 763023586749962799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_30
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 48
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1294bafd5224b7b0800000000000000
+      internalID: -5209501081927380451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_31
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 47
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eccef563983560220800000000000000
+      internalID: 2451738895937694926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_32
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 45
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5a7d462a182ce990800000000000000
+      internalID: -7355459998625990052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_33
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 54
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90265a5bc19ab1d00800000000000000
+      internalID: 944534487635943945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_34
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 50
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95856dc5c67f22f10800000000000000
+      internalID: 2243627609170008153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_0: 4057705390375966299
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_1: -2239307397723009077
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_10: -8679351972017654980
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_11: -2600173097501158212
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_12: -7329243680596191662
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_13: 8093385555061095395
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_14: 887371859910362837
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_15: 1525424633642317784
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_16: 4479574179813726961
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_17: 8440295331796355953
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_18: -7396919523044385666
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_19: -3059244801345146285
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_2: 3855339095920359345
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_20: 1081301908163318143
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_21: 4961666853988032570
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_22: -47234632440767632
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_23: -1638855217142291545
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_24: 4288770759994070515
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_25: 108420081941974789
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_26: 3554027114226634310
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_27: -8492823343882884572
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_28: 6584054924919894034
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_29: 763023586749962799
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_3: -5818330967534232682
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_30: -5209501081927380451
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_31: 2451738895937694926
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_32: -7355459998625990052
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_33: 944534487635943945
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_34: 2243627609170008153
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_4: -3104839508599600908
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_5: -5266562251813836914
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_6: 279570544377209119
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_7: 5509137413224929772
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_8: -2105299928211731412
+      865-8651740_flame-fire-transparency-and-translucency-fire-magic-transparent_9: -3524157689563182467
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
