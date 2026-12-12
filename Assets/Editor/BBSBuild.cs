@@ -101,7 +101,12 @@ public static class BBSBuild
 
         BuildReport report = BuildPipeline.BuildPlayer(options);
         Debug.Log("BBS: iOS build result " + report.summary.result + " -> " + buildDir);
-        if (report.summary.result != BuildResult.Succeeded) EditorApplication.Exit(1);
+        if (report.summary.result != BuildResult.Succeeded)
+        {
+            EditorApplication.Exit(1);
+            return;
+        }
+        Debug.Log("Build succeeded!");
     }
 }
 #endif
