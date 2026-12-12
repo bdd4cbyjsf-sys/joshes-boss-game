@@ -8,7 +8,7 @@ on:
 jobs:
   build-ios:
     name: Unity iOS -> unsigned IPA
-    runs-on: macos-13
+    runs-on: macos-14
     timeout-minutes: 120
 
     steps:
