@@ -50,6 +50,19 @@ jobs:
             build
           APP="$(find derived/Build/Products -name '*.app' -maxdepth 3 -type d | head -n1)"
           echo "App: $APP"
+          # Sideloadly cannot re-sign FAT (universal) unsigned binaries (e.g. Unity 6
+          # UnityRuntime.framework) and rejects stale _CodeSignature. Thin every
+          # universal binary to arm64 and strip all existing/invalid signatures so the
+          # signing tool gets clean, thin, unsigned Mach-O files.
+          while IFS= read -r -d '' f; do
+            if file "$f" | grep -q "Mach-O universal"; then
+              echo "Thinning $f"; lipo -thin arm64 "$f" -output "$f.thin" && chmod 755 "$f.thin" && mv -f "$f.thin" "$f"
+            fi
+          done < <(find "$APP" -type f -print0)
+          while IFS= read -r -d '' f; do
+            file "$f" | grep -q "Mach-O" && codesign --remove-signature "$f" >/dev/null 2>&1 || true
+          done < <(find "$APP" -type f -print0)
+          find "$APP" -name _CodeSignature -type d -prune -exec rm -rf {} + 2>/dev/null || true
           rm -rf Payload BossBattle.ipa
           mkdir -p Payload
           cp -R "$APP" Payload/
